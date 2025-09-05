@@ -1,0 +1,5 @@
+.react-flow-node-overrides .react-flow__node-default {
+  border: none;
+  box-shadow: none;
+  background: transparent;
+}
